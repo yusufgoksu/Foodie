@@ -1,50 +1,65 @@
-# Welcome to your Expo app 👋
+# 🍽️ Foodie – Mobile Recipe Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Foodie is a **mobile recipe application** developed using **React Native** with **Expo** as the development environment.  
+The project was created **for educational and experimental purposes** as part of a course assignment and demonstrates the core concepts of mobile application development.
 
-## Get started
+---
 
-1. Install dependencies
+## 📱 Application Overview
 
+Foodie allows users to:
+- Browse recipes from different categories
+- View detailed recipe information
+- Favorite and unfavorite recipes
+- Add, edit, and delete their own recipes
+
+The application follows a **mobile-first design** and is intended to run on **Android and iOS platforms**.  
+A web preview is used only for development and testing purposes.
+
+---
+
+## 🛠️ Technologies Used
+
+- **React Native** – Mobile application framework  
+- **Expo** – Development and build environment  
+- **Expo Router** – File-based navigation  
+- **JavaScript / TypeScript**  
+- **React Hooks** (`useState`)
+
+---
+
+## ✨ Features
+
+- 📂 Horizontal recipe categories (10+ categories)
+- 📄 Recipe detail page with:
+  - Ingredients
+  - Instructions
+  - Preparation time
+  - Number of servings
+  - Calories
+  - Difficulty level
+- ❤️ Favorite / unfavorite recipes
+- 🍳 “My Food” section for user-added recipes
+- ➕ Add new recipe form
+- ✏️ Edit and 🗑️ delete recipes
+- 🔙 Back navigation between screens
+
+---
+
+## 🎯 Purpose of the Project
+
+This project was developed **for learning and demonstration purposes**.  
+Its main goals are:
+- To practice **mobile application development with React Native**
+- To understand **navigation, state management, and UI design** in mobile apps
+- To build a functional prototype aligned with course requirements
+
+The application is **not intended for production use**.
+
+---
+
+## ▶️ Running the Application
+
+1. Install dependencies:
    ```bash
    npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
